@@ -4,6 +4,12 @@ const JOURNAL = [
   {
     "date": "2026-11-25",
     "type": "Capture",
+    "title": "Framework for scoring how much an org's work reduces AI risk (to route fellowship grads)",
+    "text": "Someone is building a framework to assess how much an org's work actually reduces AI risks, to inform where fellowships route their graduates; Max flagged it as worth looking into and thinking about.\nOpen question: What existing rubrics, scorecards or evaluation frameworks exist, for AIS orgs or in other fields?"
+  },
+  {
+    "date": "2026-11-25",
+    "type": "Capture",
     "title": "Post-ASI institution design is low value: focus on the now and the soon",
     "text": "Thinking about how to organise human society in a good post-superintelligence future is low expected value, because superintelligent AI will be the ones to figure out how institutions adapt; the value is in the now and the soon, making the intelligence explosion go well."
   },
