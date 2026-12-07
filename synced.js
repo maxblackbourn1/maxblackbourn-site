@@ -18,5 +18,12 @@ const JOURNAL = [
     "type": "Capture",
     "title": "Where does \"China can just steal the weights, so a lead doesn't help\" come from, and what's the evidence?",
     "text": "Common argument in AI safety/US–China discussion: if frontier labs have weak security, China can steal model weights, so a US compute/model lead doesn't translate into a real lead.\nOpen question: Where does this come from, and what actually backs it? Has any frontier lab's weights been stolen, or is it a threat-model argument (RAND SL levels, lab security gaps) plus cases like the Google insider theft? How does it change the value of a lead and of export controls?"
+  },
+  {
+    "date": "2026-11-24",
+    "type": "Capture",
+    "title": "Christiano/Dwarkesh: labs can't defend algorithmic secrets (Hacktron → OpenAI repo)",
+    "text": "Hacktron reached a large OpenAI software repo containing algorithmic secrets within 72 hours, with 3 capable people plus Claude and Codex, so a state actor like China could plausibly just hack its way to our ASI weights and secrets.\nHigh uncertainty as to how much this broadly holds up.\nOpen question: Does \"China can just hack and get our ASI weights\" actually hold up? Worth exploring more.",
+    "link": "https://www.dwarkesh.com/p/paul-christiano-2"
   }
 ];
